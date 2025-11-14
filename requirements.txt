@@ -1,0 +1,6 @@
+sqlalchemy
+pymysql 
+streamlit 
+python-dotenv 
+pandas
+streamlit-aggrid

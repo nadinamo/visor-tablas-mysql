@@ -1,0 +1,8 @@
+# MySQL Database Configuration
+# Replace these values with your actual database credentials
+
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=your_mysql_username1
+DB_PASSWORD=your_mysql_password
+DB_NAME=your_database_name
